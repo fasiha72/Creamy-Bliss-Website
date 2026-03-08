@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="shortcut icon" href="./images/icons8-icecream-64.png" type="image/x-icon">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body class="font-sans">
+
+    <!-- HERO SECTION STARTS HERE -->
+
+
+    <section class="relative h-screen bg-cover bg-center pt-28" style="background-image:url('./images/image.jpg');">
+
+        <div class="absolute inset-0 bg-black/50"></div>
+
+        <nav
+            class="fixed top-6 left-1/2 -translate-x-1/2 z-50 flex justify-between items-center w-11/12 max-w-5xl px-6 py-4 bg-black/70 backdrop-blur-md rounded-3xl shadow-lg transition-all duration-500 hover:bg-black/80">
+
+            <!-- Logo -->
+            <div class="flex items-center space-x-2">
+                <img src="./images/icons8-icecream-64.png" alt="Creamy Bliss Logo"
+                    class="w-12 h-12 sm:w-14 sm:h-14 rounded-full shadow-md">
+                <span class="text-2xl sm:text-3xl font-bold text-white hover:scale-110 transition-transform">
+                    Creamy Bliss
+                </span>
+            </div>
+
+            <!-- Desktop Menu -->
+
+            <ul class="flex space-x-8 text-sm font-semibold tracking-wider text-white hidden md:flex">
+                <li><a href="#products" class="cursor-pointer hover:text-pink-300 transition">OUR PRODUCTS</a></li>
+                <li><a href="#menu" class="cursor-pointer hover:text-pink-300 transition">MENU</a></li>
+                <li><a href="#about" class="cursor-pointer hover:text-pink-300 transition">ABOUT US</a></li>
+                <li><a href="#premium" class="cursor-pointer hover:text-pink-300 transition">BLISS PREMIUM</a></li>
+                <li><a href="#special" class="cursor-pointer hover:text-pink-300 transition">BLISS SPECIAL</a></li>
+            </ul>
+
+            <div class="md:hidden flex flex-col space-y-1 cursor-pointer">
+                <span class="block w-6 h-0.5 bg-white rounded"></span>
+                <span class="block w-6 h-0.5 bg-white rounded"></span>
+                <span class="block w-6 h-0.5 bg-white rounded"></span>
+            </div>
+
+        </nav>
+
+        <!-- HERO CONTENT -->
+        <div class="relative z-10 flex items-center h-full px-6 sm:px-10">
+            <div class="max-w-xl text-white space-y-6">
+                <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold fade-up">
+                    It's Bliss time
+                </h1>
+
+                <p class="text-lg sm:text-xl text-gray-200 fade-up" style="animation-delay:0.3s">
+                    Enjoy our delicious scoops, pints, affogatos, sundaes, soft serve,
+                    and refreshing Aperitivo drinks! 🍦
+                </p>
+
+                <button
+                    class="bg-[#f3c7a4] text-black px-8 py-3 rounded-full font-semibold transition hover:bg-[#e9b892] hover:scale-110 order-btn fade-up"
+                    style="animation-delay:0.6s">
+                    ORDER NOW
+                </button>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- HERO SECTION ENDS HERE -->
+
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@2.5.1/dist/flowbite.min.js"></script>
+
+
+
+
+    <!-- PRODUCTS SECTION STARTS HERE -->
+
+
+    <section id="products" class="py-14 px-5 max-w-7xl mx-auto">
+    </section>
+
+
+    <section class="py-24 px-6 max-w-7xl mx-auto">
+
+
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-bold text-gray-900">Our Products</h2>
+            <p class="text-gray-500 mt-3">Delicious flavours made with love and creamy perfection 🍦</p>
+            <div class="w-24 h-1 bg-pink-500 mx-auto mt-4 rounded"></div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+
+            <!-- Card 1 -->
+            <div
+                class="text-center ice-card bg-white/60 backdrop-blur-md p-6 rounded-2xl shadow-lg hover:shadow-2xl group">
+                <img src="./images/strawberrycone.png"
+                    class="w-48 mx-auto float-ice group-hover:scale-110 transition duration-500">
+                <p class="text-pink-500 font-semibold mt-4 tracking-wider">Flavour</p>
+                <h3 class="text-xl font-bold">Strawberry Ice Cream</h3>
+            </div>
+
+            <!-- Card 2 -->
+            <div
+                class="text-center ice-card bg-white/60 backdrop-blur-md p-6 rounded-2xl shadow-lg hover:shadow-2xl group">
+                <img src="./images/chocolatecone.png"
+                    class="w-48 mx-auto float-ice group-hover:scale-110 transition duration-500">
+                <p class="text-pink-500 font-semibold mt-4 tracking-wider">Flavour</p>
+                <h3 class="text-xl font-bold">Chocolate Ice Cream</h3>
+            </div>
+
+            <!-- Card 3 -->
+            <div
+                class="text-center ice-card bg-white/60 backdrop-blur-md p-6 rounded-2xl shadow-lg hover:shadow-2xl group">
+                <img src="./images/vanillacone.png"
+                    class="w-48 mx-auto float-ice group-hover:scale-110 transition duration-500">
+                <p class="text-pink-500 font-semibold mt-4 tracking-wider">Flavour</p>
+                <h3 class="text-xl font-bold">Vanilla Ice Cream</h3>
+            </div>
+
+            <!-- Card 4 -->
+            <div
+                class="text-center ice-card bg-white/60 backdrop-blur-md p-6 rounded-2xl shadow-lg hover:shadow-2xl group">
+                <img src="./images/mixberry.png"
+                    class="w-48 mx-auto float-ice group-hover:scale-110 transition duration-500">
+                <p class="text-pink-500 font-semibold mt-4 tracking-wider">Flavour</p>
+                <h3 class="text-xl font-bold">Mix Berry Ice Cream</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PRODUCTS SECTION ENDS HERE  -->
+
+    <!-- MENU SECTION STARTS HERE -->
+
+    <section id="menu" class="py-14 px-5 max-w-7xl mx-auto">
+    </section>
+
+    <section class="py-20 bg-gradient-to-b from-pink-50 to-white">
+
+        <div class="text-center mb-14 px-6">
+            <h2 class="text-4xl font-bold text-gray-900 mb-4">
+                Menu
+            </h2>
+
+            <p class="text-gray-500 max-w-2xl mx-auto">
+                Explore our creamy and delicious ice-cream flavours made with love.
+            </p>
+
+            <div class="w-24 h-1 bg-pink-500 mx-auto mt-4 rounded"></div>
+        </div>
+
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 max-w-6xl mx-auto px-6">
+
+            <!-- Card 1 -->
+            <div
+                class="menu-card bg-white p-8 rounded-2xl shadow-md border border-gray-100 relative text-center group hover:shadow-2xl">
+                <img src="./images/pistachio.png" class="h-52 mx-auto mb-6 float-menu group-hover:scale-110 transition">
+                <button
+                    class="plus-btn hot-pink-btn text-white w-12 h-12 rounded-full absolute top-1/2 right-6 flex items-center justify-center text-2xl shadow-lg transition">+</button>
+
+                <div class="flex justify-between items-end mt-4">
+                    <div class="text-left">
+                        <p class="text-pink-500 text-xs font-bold uppercase tracking-wider">Flavour</p>
+                        <h4 class="text-xl font-bold text-gray-800">Pistachio</h4>
+                    </div>
+                    <span class="text-pink-500 font-bold text-2xl">$8.99</span>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div
+                class="menu-card bg-white p-8 rounded-2xl shadow-md border border-gray-100 relative text-center group hover:shadow-2xl">
+                <img src="./images/strawberry.png"
+                    class="h-52 mx-auto mb-6 float-menu group-hover:scale-110 transition">
+                <button
+                    class="plus-btn hot-pink-btn text-white w-12 h-12 rounded-full absolute top-1/2 right-6 flex items-center justify-center text-2xl shadow-lg transition">+</button>
+
+                <div class="flex justify-between items-end mt-4">
+                    <div class="text-left">
+                        <p class="text-pink-500 text-xs font-bold uppercase tracking-wider">Flavour</p>
+                        <h4 class="text-xl font-bold text-gray-800">Strawberry</h4>
+                    </div>
+                    <span class="text-pink-500 font-bold text-2xl">$8.99</span>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div
+                class="menu-card bg-white p-8 rounded-2xl shadow-md border border-gray-100 relative text-center group hover:shadow-2xl">
+                <img src="./images/mango.png" class="h-52 mx-auto mb-6 float-menu group-hover:scale-110 transition">
+                <button
+                    class="plus-btn hot-pink-btn text-white w-12 h-12 rounded-full absolute top-1/2 right-6 flex items-center justify-center text-2xl shadow-lg transition">+</button>
+
+                <div class="flex justify-between items-end mt-4">
+                    <div class="text-left">
+                        <p class="text-pink-500 text-xs font-bold uppercase tracking-wider">Flavour</p>
+                        <h4 class="text-xl font-bold text-gray-800">Mango</h4>
+                    </div>
+                    <span class="text-pink-500 font-bold text-2xl">$8.99</span>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div
+                class="menu-card bg-white p-8 rounded-2xl shadow-md border border-gray-100 relative text-center group hover:shadow-2xl">
+                <img src="./images/chocolate.png" class="h-52 mx-auto mb-6 float-menu group-hover:scale-110 transition">
+                <button
+                    class="plus-btn hot-pink-btn text-white w-12 h-12 rounded-full absolute top-1/2 right-6 flex items-center justify-center text-2xl shadow-lg transition">+</button>
+
+                <div class="flex justify-between items-end mt-4">
+                    <div class="text-left">
+                        <p class="text-pink-500 text-xs font-bold uppercase tracking-wider">Flavour</p>
+                        <h4 class="text-xl font-bold text-gray-800">Choco Chip</h4>
+                    </div>
+                    <span class="text-pink-500 font-bold text-2xl">$8.99</span>
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div
+                class="menu-card bg-white p-8 rounded-2xl shadow-md border border-gray-100 relative text-center group hover:shadow-2xl">
+                <img src="./images/vanilla.png" class="h-52 mx-auto mb-6 float-menu group-hover:scale-110 transition">
+                <button
+                    class="plus-btn hot-pink-btn text-white w-12 h-12 rounded-full absolute top-1/2 right-6 flex items-center justify-center text-2xl shadow-lg transition">+</button>
+
+                <div class="flex justify-between items-end mt-4">
+                    <div class="text-left">
+                        <p class="text-pink-500 text-xs font-bold uppercase tracking-wider">Flavour</p>
+                        <h4 class="text-xl font-bold text-gray-800">Vanilla</h4>
+                    </div>
+                    <span class="text-pink-500 font-bold text-2xl">$8.99</span>
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div
+                class="menu-card bg-white p-8 rounded-2xl shadow-md border border-gray-100 relative text-center group hover:shadow-2xl">
+                <img src="./images/flavour.jpg" class="h-52 mx-auto mb-6 float-menu group-hover:scale-110 transition">
+                <button
+                    class="plus-btn hot-pink-btn text-white w-12 h-12 rounded-full absolute top-1/2 right-6 flex items-center justify-center text-2xl shadow-lg transition">+</button>
+
+                <div class="flex justify-between items-end mt-4">
+                    <div class="text-left">
+                        <p class="text-pink-500 text-xs font-bold uppercase tracking-wider">Flavour</p>
+                        <h4 class="text-xl font-bold text-gray-800">Mix Berry</h4>
+                    </div>
+                    <span class="text-pink-500 font-bold text-2xl">$8.99</span>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- MENU SECTION ENDS HERE -->
+
+    <!-- ABOUT US SECTION STARTS HERE -->
+
+    <section id="about" class="py-14 px-5 max-w-7xl mx-auto">
+    </section>
+
+    <div class="text-center py-16">
+        <h2 class="text-4xl font-bold text-gray-900">
+            About Us
+        </h2>
+        <div class="w-24 h-1 bg-pink-500 mx-auto mt-4 rounded"></div>
+    </div>
+
+    <section class="py-16 bg-gradient-to-b from-white to-pink-50">
+
+        <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center gap-12 special-card">
+
+            <!-- Image -->
+            <div class="md:w-1/2 bg-gradient-to-br from-pink-500 to-pink-600 p-12 rounded-3xl">
+                <img src="./images/flavour.png" class="w-full drop-shadow-2xl">
+            </div>
+
+            <!-- Content -->
+            <div class="md:w-1/2">
+
+                <h3 class="text-3xl font-bold mb-6 text-gray-900">
+                    Oreo Special
+                </h3>
+
+                <p class="text-gray-600 mb-8 leading-relaxed">
+                    Experience our most loved creamy delight made with premium ingredients.
+                    A perfect blend of sweetness and flavour that melts in your mouth.
+                </p>
+
+                <div class="flex gap-4 mb-8 items-center">
+                    <span class="border border-pink-500 px-4 py-1 rounded text-gray-700">
+                        200gm
+                    </span>
+
+                    <span class="bg-pink-100 text-pink-500 px-4 py-1 rounded font-bold">
+                        $8.99
+                    </span>
+                </div>
+
+                <button class="hot-pink-btn text-white px-8 py-3 rounded-lg font-bold">
+                    ORDER NOW
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT US SECTION ENDS HERE  -->
+
+
+
+    <!-- PREMIUM SECTION STARTS HERE -->
+
+    <section id="premium" class="py-14 px-5 max-w-7xl mx-auto">
+    </section>
+
+    <section class="py-24 bg-gradient-to-b from-white to-pink-50 px-6">
+
+        <div class="text-center max-w-3xl mx-auto mb-16">
+
+            <h2 class="text-4xl font-bold mb-4 text-gray-900">
+                CreamyBliss Premium
+            </h2>
+
+            <p class="text-gray-500">
+                Discover our premium handcrafted ice-cream flavours made with love and creamy perfection.
+            </p>
+
+            <div class="w-24 h-1 bg-pink-500 mx-auto mt-4 rounded"></div>
+
+        </div>
+
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10 text-center max-w-7xl mx-auto">
+
+
+            <!-- Card 1 -->
+            <div class="premium-card bg-white p-8 rounded-2xl shadow-md group">
+
+                <h3 class="text-lg font-semibold mb-4">
+                    Chocolate Ice Cream
+                </h3>
+
+                <img src="./images/chocolate.png"
+                    class="mx-auto w-44 float-premium group-hover:scale-110 transition duration-500">
+
+                <p class="text-gray-500 text-sm mt-4 mb-6">
+                    All you need is just a scoop of ice cream that fulfil your craving,
+                    perfect for summer days.
+                </p>
+
+                <button class="premium-btn px-6 py-2 rounded-lg font-semibold">
+                    Order Now
+                </button>
+
+            </div>
+
+
+            <!-- Card 2 -->
+            <div class="premium-card bg-white p-8 rounded-2xl shadow-md group">
+
+                <h3 class="text-lg font-semibold mb-4">
+                    Strawberry Ice Cream
+                </h3>
+
+                <img src="./images/strawberry.png"
+                    class="mx-auto w-44 float-premium group-hover:scale-110 transition duration-500">
+
+                <p class="text-gray-500 text-sm mt-4 mb-6">
+                    All you need is just a scoop of ice cream that fulfil your craving,
+                    perfect for summer days.
+                </p>
+
+                <button class="premium-btn px-6 py-2 rounded-lg font-semibold">
+                    Order Now
+                </button>
+
+            </div>
+
+
+            <!-- Card 3 -->
+            <div class="premium-card bg-white p-8 rounded-2xl shadow-md group">
+
+                <h3 class="text-lg font-semibold mb-4">
+                    Vanilla Ice Cream
+                </h3>
+
+                <img src="./images/vanilla.png"
+                    class="mx-auto w-30 float-premium group-hover:scale-110 transition duration-500">
+
+                <p class="text-gray-500 text-sm mt-4 mb-6">
+                    All you need is just a scoop of ice cream that fulfil your craving,
+                    perfect for summer days.
+                </p>
+
+                <button class="premium-btn px-6 py-2 rounded-lg font-semibold">
+                    Order Now
+                </button>
+
+            </div>
+
+
+            <!-- Card 4 -->
+            <div class="premium-card bg-white p-8 rounded-2xl shadow-md group">
+
+                <h3 class="text-lg font-semibold mb-4">
+                    Blueberry Ice Cream
+                </h3>
+
+                <img src="./images/blueberry.png"
+                    class="mx-auto w-44 float-premium group-hover:scale-110 transition duration-500">
+
+                <p class="text-gray-500 text-sm mt-4 mb-6">
+                    All you need is just a scoop of ice cream that fulfil your craving,
+                    perfect for summer days.
+                </p>
+
+                <button class="premium-btn px-6 py-2 rounded-lg font-semibold">
+                    Order Now
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PREMIUM SECTION ENDS HERE -->
+
+    <!-- SPECIAL SECTION STARTS HERE -->
+
+    <section id="special" class="py-14 px-5 max-w-7xl mx-auto">
+    </section>
+
+
+    <section class="relative overflow-hidden py-32 px-10 bg-pink-200">
+
+        <div class="bg-circle w-72 h-72 bg-pink-400 top-10 left-10"></div>
+        <div class="bg-circle w-72 h-72 bg-purple-400 bottom-10 right-10"></div>
+
+
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 items-center gap-10 relative z-10">
+
+
+            <div class="space-y-6">
+
+                <h2 class="text-4xl font-bold text-gray-900">
+                    CreamyBliss Special
+                </h2>
+
+                <p class="text-gray-700 leading-relaxed">
+                    Copper mug try-hard pitchfork pour-over freegan heirloom neutra air plant
+                    cold-pressed tacos poke beard tote bag. Heirloom echo park mlkshk tote bag
+                    selvage hot chicken authentic tumeric truffaut hexagon try-hard chambray.
+                </p>
+
+                <button class="order-btn text-white px-8 py-3 rounded-lg font-semibold">
+                    ORDER NOW
+                </button>
+
+            </div>
+
+            <div class="flex justify-center">
+
+                <img src="./images/specials.png" class="w-80 drop-shadow-2xl float-special special-img">
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+   
+
+    <!-- FOOTER STARTS HERE -->
+
+    <footer class="relative bg-gradient-to-b from-black via-gray-900 to-black text-white pt-32 pb-20 overflow-hidden">
+
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12 text-center md:text-left">
+
+        <!-- Location -->
+        <div class="footer-card p-8 rounded-xl">
+            <div class="mb-4 flex justify-center md:justify-start">
+                <svg class="w-8 h-8 text-pink-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                </svg>
+            </div>
+            <h4 class="text-xl font-bold mb-4">Location</h4>
+            <p class="text-gray-400">Shop 4, 123 Main Street, Springfield, USA</p>
+        </div>
+
+        <!-- Brand -->
+        <div class="footer-card p-8 rounded-xl text-center">
+            <h3 class="text-3xl font-bold mb-6 brand-glow">CreamyBliss</h3>
+            <p class="text-gray-400 mb-8">
+                Indulge in our creamy delights and experience pure bliss with every scoop!
+            </p>
+            <div class="border-t border-gray-800 pt-6">
+                <span class="text-pink-500 font-bold">CreamyBliss</span>
+                <span class="text-gray-500"> © 2026 — All Rights Reserved</span>
+            </div>
+        </div>
+
+        <!-- Social -->
+        <div class="footer-card p-8 rounded-xl">
+            <h4 class="text-xl font-bold mb-4">Join Us</h4>
+            <p class="text-gray-400 mb-6">
+                Join us on social media and share your creamy bliss moments! Follow for latest updates and promotions 🍦
+            </p>
+            <div class="flex justify-center md:justify-start space-x-6 text-gray-400 text-lg">
+                <a href="#" class="social-icon">
+                    <img src="./images/facebook.png" alt="Facebook" class="w-8 h-8">
+                </a>
+                <a href="#" class="social-icon">
+                    <img src="./images/twitter.png" alt="Twitter" class="w-8 h-8">
+                </a>
+                <a href="#" class="social-icon">
+                    <img src="./images/insta.png" alt="Instagram" class="w-8 h-8">
+                </a>
+                <a href="#" class="social-icon">
+                    <img src="./images/linkdin.png" alt="LinkedIn" class="w-8 h-8">
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+</footer>
+
+    <!-- FOOTER ENDS HERE -->
+
+
+</body>
+
+</html>
